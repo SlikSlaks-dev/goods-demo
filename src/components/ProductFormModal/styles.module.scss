@@ -1,0 +1,137 @@
+.modal {
+  :global {
+    .ant-modal-content {
+      padding: 6px;
+      background: #ffffff;
+      border-radius: 40px;
+    }
+
+    .ant-modal-header {
+      padding: 48px 48px 0;
+      margin: 0;
+      border-radius: 34px 34px 0 0;
+      border-bottom: none;
+    }
+
+    .ant-modal-title {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 110%;
+      letter-spacing: -0.015em;
+      color: #232323;
+    }
+
+    .ant-modal-body {
+      padding: 32px 48px;
+      background: transparent;
+    }
+
+    .ant-modal-footer {
+      padding: 0 48px 48px;
+      border-top: none;
+    }
+
+    /* Close button */
+    .ant-modal-close {
+      top: 24px;
+      right: 24px;
+      color: #9c9c9c;
+    }
+
+    /* Labels */
+    .ant-form-item-label > label {
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 150%;
+      letter-spacing: -0.015em;
+      color: #232323;
+    }
+
+    /* Inputs */
+    .ant-input,
+    .ant-input-number {
+      height: 55px;
+      padding: 14px 16px;
+      background: #ffffff;
+      border: 1.5px solid #ededed;
+      border-radius: 12px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 150%;
+      letter-spacing: -0.015em;
+      color: #232323;
+    }
+
+    .ant-input-number {
+      padding: 0;
+
+      .ant-input-number-input {
+        height: 55px;
+        padding: 14px 16px;
+        font-family: 'Inter', sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+      }
+    }
+
+    .ant-form {
+      width: 100%;
+    }
+
+    .ant-form-item {
+      margin-bottom: 20px;
+    }
+
+    /* OK button — стиль кнопки "Войти" */
+    .ant-btn-primary {
+      height: 54px;
+      min-width: 140px;
+      background: linear-gradient(0deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.12) 100%),
+        #242edb;
+      border: 1px solid #367aff;
+      box-shadow:
+        0 8px 8px rgba(54, 122, 255, 0.03),
+        inset 0 -2px 0 1px rgba(0, 0, 0, 0.08);
+      border-radius: 12px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 120%;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+
+      &:hover {
+        background: linear-gradient(
+            0deg,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(255, 255, 255, 0.2) 100%
+          ),
+          #242edb;
+        border-color: #367aff;
+        color: #ffffff;
+      }
+    }
+
+    /* Cancel button */
+    .ant-btn-default {
+      height: 54px;
+      min-width: 140px;
+      border: 1.5px solid #ededed;
+      border-radius: 12px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 120%;
+      letter-spacing: -0.01em;
+      color: #232323;
+
+      &:hover {
+        border-color: #c9c9c9;
+        color: #232323;
+      }
+    }
+  }
+}
